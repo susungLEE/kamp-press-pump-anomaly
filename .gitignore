@@ -1,0 +1,6 @@
+press_data_normal.csv
+outlier_data.csv
+__pycache__/
+.ipynb_checkpoints/
+figs/
+*.xls
